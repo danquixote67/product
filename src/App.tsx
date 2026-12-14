@@ -63,7 +63,7 @@ export default function App() {
           Return to Home page
         </button>
         <p>
-          <img src-={logo} style={{scale: "0.1"}}></img>
+          <img src={logo} style={{scale: "0.1"}}></img>
           The recent allegations of our exploitation of the underage and
           underinformed are folly.
         </p>
