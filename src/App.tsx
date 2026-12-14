@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 import graph from "./assets/graph.png";
+import logo from "./assets/logo.png";
 
 import intro from "./assets/Hi!.mp4";
 
@@ -62,6 +63,7 @@ export default function App() {
           Return to Home page
         </button>
         <p>
+          <img src-={logo} style={{scale: "0.1"}}></img>
           The recent allegations of our exploitation of the underage and
           underinformed are folly.
         </p>
