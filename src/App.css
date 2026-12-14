@@ -1,0 +1,14 @@
+.options {
+  position: absolute;
+  cursor: pointer;
+}
+
+.options:hover {
+  color: red;
+  font-size: 2em;
+  display: flex;
+}
+
+body {
+  background-color: rgb(63, 60, 83)
+}
