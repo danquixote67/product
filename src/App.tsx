@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import graph from 
 
 import intro from "./assets/Hi!.mp4";
 
