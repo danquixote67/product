@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./App.css";
-import graph from 
+import graph from "./assets/graph.png";
 
 import intro from "./assets/Hi!.mp4";
 
@@ -138,6 +138,7 @@ export default function App() {
           because no (or much less) money will be spent on colonzing plants and
           building rather large buildings for customers. Space travel can cost up to 4 billion dollars at max, so let's say technology advances and we require 3 billion. Let's add another fat billion for initial building materials and construction, coming out to 4 billion. We would heavily advertise to businesses at first and add a lot of flat charges from custom business plans requests, to help build back that initial charges. We'd probably ask some space companies to help cover ship-building charges and use some trust investments from people looking to play the long game.
         </p>
+        <img src={graph} />    
       </>
     );
   }
